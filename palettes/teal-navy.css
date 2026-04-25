@@ -1,0 +1,29 @@
+/* Palette: teal-navy
+   Specialty fit: généraliste, médecine générale, médecine interne
+   Mood: trust, calm, clinical professionalism
+   Default palette — used by Siari (dentist prototype repurposed here as generalist). */
+
+:root {
+  --color-primary: #00bac6;
+  --color-primary-dark: #008891;
+  --color-primary-light: #7cdfe6;
+
+  --color-secondary: #092032;
+  --color-secondary-dark: #04121e;
+  --color-secondary-light: #1a3a54;
+
+  --color-accent: #ffb703;
+
+  --color-bg: #ffffff;
+  --color-bg-alt: #f4fafb;
+  --color-bg-muted: #eef4f6;
+
+  --color-text: #0d2131;
+  --color-text-muted: #4d6170;
+  --color-text-inverse: #ffffff;
+
+  --color-border: #d9e4ea;
+  --color-success: #2fa06d;
+  --color-warning: #d98f00;
+  --color-error: #c44040;
+}

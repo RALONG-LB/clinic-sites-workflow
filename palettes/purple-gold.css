@@ -1,0 +1,29 @@
+/* Palette: purple-gold
+   Specialty fit: esthétique, dermatologie, médecine anti-âge
+   Mood: premium, elegant, upscale
+   Translation note: "esthétique" = aesthetic medicine, "dermatologie" = dermatology */
+
+:root {
+  --color-primary: #6a3a8a;
+  --color-primary-dark: #4a2764;
+  --color-primary-light: #9868b8;
+
+  --color-secondary: #2e1c3a;
+  --color-secondary-dark: #180e1f;
+  --color-secondary-light: #4c325c;
+
+  --color-accent: #c9a961;
+
+  --color-bg: #fffdf8;
+  --color-bg-alt: #f7f0ee;
+  --color-bg-muted: #ece2e8;
+
+  --color-text: #1d1227;
+  --color-text-muted: #5d4d62;
+  --color-text-inverse: #ffffff;
+
+  --color-border: #e4d8e0;
+  --color-success: #2fa06d;
+  --color-warning: #d98f00;
+  --color-error: #c44040;
+}

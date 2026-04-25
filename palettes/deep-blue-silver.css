@@ -1,0 +1,29 @@
+/* Palette: deep-blue-silver
+   Specialty fit: radiologie, laboratoires d'analyses, imagerie médicale
+   Mood: precision, technology, seriousness — the "lab-coat and equipment" aesthetic
+   Translation note: "radiologie" = radiology, "laboratoires d'analyses" = medical testing labs */
+
+:root {
+  --color-primary: #1c4e80;
+  --color-primary-dark: #0e3561;
+  --color-primary-light: #4a7fb5;
+
+  --color-secondary: #7d8996;
+  --color-secondary-dark: #5a6570;
+  --color-secondary-light: #aab4be;
+
+  --color-accent: #00a3a3;
+
+  --color-bg: #ffffff;
+  --color-bg-alt: #f1f4f8;
+  --color-bg-muted: #e4e9f0;
+
+  --color-text: #0a1a2e;
+  --color-text-muted: #556070;
+  --color-text-inverse: #ffffff;
+
+  --color-border: #d5dce5;
+  --color-success: #2fa06d;
+  --color-warning: #d98f00;
+  --color-error: #c44040;
+}

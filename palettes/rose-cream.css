@@ -1,0 +1,29 @@
+/* Palette: rose-cream
+   Specialty fit: gynécologie, obstétrique, santé de la femme, pédiatrie douce
+   Mood: warmth, care, reassurance — avoids clinical coldness
+   Translation note: "gynécologie" = gynecology */
+
+:root {
+  --color-primary: #c5748a;
+  --color-primary-dark: #994f64;
+  --color-primary-light: #e6aebd;
+
+  --color-secondary: #3a2430;
+  --color-secondary-dark: #21131b;
+  --color-secondary-light: #5a3c4a;
+
+  --color-accent: #f0a860;
+
+  --color-bg: #fffaf5;
+  --color-bg-alt: #fdf0e9;
+  --color-bg-muted: #f7e4dc;
+
+  --color-text: #2b1a23;
+  --color-text-muted: #6a5560;
+  --color-text-inverse: #ffffff;
+
+  --color-border: #ecd9d1;
+  --color-success: #2fa06d;
+  --color-warning: #d98f00;
+  --color-error: #c44040;
+}

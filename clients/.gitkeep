@@ -1,0 +1,2 @@
+# Per-client folders go here. Each <slug>/ is created by ./scripts/new-client.sh.
+# config.local.js, secrets/, and any private PDFs inside <slug>/ are git-ignored.

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Per-client: override these three. -->
+  <title>Nom du Cabinet — Spécialité à Ville</title>
+  <meta name="description" content="Cabinet [spécialité] à [ville]. Prise de rendez-vous en ligne, soins adaptés, équipe à l'écoute." />
+  <link rel="canonical" href="https://CLINIC-DOMAIN.TLD/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nom du Cabinet — Ville" />
+  <meta property="og:description" content="Prenez rendez-vous en ligne." />
+  <meta property="og:image" content="./assets/images/og-image.jpg" />
+  <meta property="og:url" content="https://CLINIC-DOMAIN.TLD/" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="./assets/images/favicon.png" type="image/png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+
+  <!-- schema.org / JSON-LD — fill in per-client -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "Nom du Cabinet",
+    "image": "https://CLINIC-DOMAIN.TLD/assets/images/og-image.jpg",
+    "telephone": "+213XXXXXXXXX",
+    "url": "https://CLINIC-DOMAIN.TLD/",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Adresse",
+      "addressLocality": "Ville",
+      "addressCountry": "DZ"
+    },
+    "openingHoursSpecification": []
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============== HEADER ============== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="#" class="site-logo" data-fr="Nom du Cabinet" data-ar="اسم العيادة">Nom du Cabinet</a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#services" data-fr="Services" data-ar="الخدمات">Services</a></li>
+          <li><a href="#about" data-fr="À propos" data-ar="من نحن">À propos</a></li>
+          <li><a href="#faq" data-fr="FAQ" data-ar="أسئلة">FAQ</a></li>
+          <li><a href="#contact" data-fr="Contact" data-ar="اتصل">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="fr" class="active">FR</button>
+        <button type="button" data-lang="ar">AR</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============== HERO ============== -->
+  <section class="hero">
+    <div class="container">
+      <div>
+        <h1 data-fr="Votre santé, notre priorité." data-ar="صحتكم، أولويتنا.">Votre santé, notre priorité.</h1>
+        <p class="lead" data-fr="Un cabinet à l'écoute, des soins de qualité, une prise de rendez-vous simple."
+                        data-ar="عيادة تستمع لكم، خدمات عالية الجودة، حجز موعد ببساطة.">
+          Un cabinet à l'écoute, des soins de qualité, une prise de rendez-vous simple.
+        </p>
+        <div class="hero-cta">
+          <a href="#appointment" class="btn btn-primary" data-fr="Prendre rendez-vous" data-ar="احجز موعدًا">Prendre rendez-vous</a>
+          <a href="tel:+213XXXXXXXXX" class="btn btn-outline" data-fr="Appeler" data-ar="اتصل">Appeler</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="./assets/images/hero.jpg" alt="Cabinet médical — accueil" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== SERVICES ============== -->
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title" data-fr="Nos services" data-ar="خدماتنا">Nos services</h2>
+      <div class="services-grid">
+        <article class="service-card">
+          <h3 data-fr="Service 1" data-ar="الخدمة 1">Service 1</h3>
+          <p data-fr="Description courte orientée patient." data-ar="وصف قصير للمريض.">Description courte orientée patient.</p>
+        </article>
+        <article class="service-card">
+          <h3 data-fr="Service 2" data-ar="الخدمة 2">Service 2</h3>
+          <p data-fr="Description courte orientée patient." data-ar="وصف قصير للمريض.">Description courte orientée patient.</p>
+        </article>
+        <article class="service-card">
+          <h3 data-fr="Service 3" data-ar="الخدمة 3">Service 3</h3>
+          <p data-fr="Description courte orientée patient." data-ar="وصف قصير للمريض.">Description courte orientée patient.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== ABOUT ============== -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="doctor-photo">
+        <img src="./assets/images/doctor.jpg" alt="Dr. NOM" />
+      </div>
+      <div>
+        <h2 data-fr="À propos du Dr. NOM" data-ar="عن الطبيب">À propos du Dr. NOM</h2>
+        <p data-fr="Présentation courte: formation, années d'expérience, philosophie de soin."
+           data-ar="تقديم مختصر: التكوين، سنوات الخبرة، فلسفة الرعاية.">
+          Présentation courte: formation, années d'expérience, philosophie de soin.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== WHY US ============== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title" data-fr="Pourquoi nous choisir" data-ar="لماذا تختارنا">Pourquoi nous choisir</h2>
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="icon" aria-hidden="true">•</div>
+          <h3 data-fr="Expertise" data-ar="خبرة">Expertise</h3>
+          <p data-fr="Années d'expérience au service des patients." data-ar="سنوات من الخبرة.">Années d'expérience au service des patients.</p>
+        </div>
+        <div class="why-item">
+          <div class="icon" aria-hidden="true">•</div>
+          <h3 data-fr="Écoute" data-ar="إصغاء">Écoute</h3>
+          <p data-fr="Du temps pour chaque patient." data-ar="وقت كافٍ لكل مريض.">Du temps pour chaque patient.</p>
+        </div>
+        <div class="why-item">
+          <div class="icon" aria-hidden="true">•</div>
+          <h3 data-fr="Équipement" data-ar="معدات">Équipement</h3>
+          <p data-fr="Matériel moderne et hygiène stricte." data-ar="معدات حديثة ونظافة صارمة.">Matériel moderne et hygiène stricte.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== TESTIMONIALS ============== -->
+  <section class="testimonials">
+    <div class="container">
+      <h2 class="section-title" data-fr="Témoignages" data-ar="آراء المرضى">Témoignages</h2>
+      <div class="testimonial-slider">
+        <div class="testimonial active">
+          <p data-fr="« Accueil chaleureux, médecin à l'écoute. »"
+             data-ar="«استقبال ودي وطبيب يستمع.»">
+            « Accueil chaleureux, médecin à l'écoute. »
+          </p>
+          <div class="author">— Prénom I., 42 ans</div>
+        </div>
+        <div class="testimonial">
+          <p data-fr="« Ponctualité et professionnalisme. »"
+             data-ar="«التزام بالمواعيد ومهنية.»">
+            « Ponctualité et professionnalisme. »
+          </p>
+          <div class="author">— Prénom I., 30 ans</div>
+        </div>
+        <div class="testimonial">
+          <p data-fr="« Explications claires, je recommande. »"
+             data-ar="«شرح واضح، أنصح به.»">
+            « Explications claires, je recommande. »
+          </p>
+          <div class="author">— Prénom I., 55 ans</div>
+        </div>
+        <div class="testimonial-dots" aria-label="Testimonial navigation"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== GALLERY ============== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title" data-fr="Le cabinet en images" data-ar="العيادة بالصور">Le cabinet en images</h2>
+      <div class="gallery-grid">
+        <img src="./assets/images/gallery-1.jpg" alt="" />
+        <img src="./assets/images/gallery-2.jpg" alt="" />
+        <img src="./assets/images/gallery-3.jpg" alt="" />
+        <img src="./assets/images/gallery-4.jpg" alt="" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== APPOINTMENT ============== -->
+  <section id="appointment" class="appointment">
+    <div class="container">
+      <h2 class="section-title" data-fr="Prendre rendez-vous" data-ar="احجز موعدًا">Prendre rendez-vous</h2>
+      <form id="appointment-form" class="appointment-form" autocomplete="on">
+        <!-- honeypot -->
+        <div class="honeypot" aria-hidden="true">
+          <label>Ne pas remplir <input type="text" name="fwebsite" tabindex="-1" autocomplete="off" /></label>
+        </div>
+        <input type="hidden" name="fform-start" value="" />
+
+        <div class="row">
+          <div class="field">
+            <label data-fr="Prénom" data-ar="الاسم">Prénom</label>
+            <input type="text" name="prenom" required />
+          </div>
+          <div class="field">
+            <label data-fr="Nom" data-ar="اللقب">Nom</label>
+            <input type="text" name="nom" required />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label data-fr="Téléphone" data-ar="الهاتف">Téléphone</label>
+            <input type="tel" name="tel" required inputmode="tel" />
+          </div>
+          <div class="field">
+            <label data-fr="Service" data-ar="الخدمة">Service</label>
+            <select name="service" required>
+              <option value="Consultation" data-fr="Consultation" data-ar="استشارة">Consultation</option>
+              <option value="Contrôle" data-fr="Contrôle" data-ar="فحص">Contrôle</option>
+              <option value="Urgence" data-fr="Urgence" data-ar="طوارئ">Urgence</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label data-fr="Date souhaitée" data-ar="التاريخ المطلوب">Date souhaitée</label>
+            <input type="date" name="date" required />
+          </div>
+          <div class="field">
+            <label data-fr="Créneau" data-ar="الوقت">Créneau</label>
+            <select name="heure">
+              <option value="09:00">09:00</option>
+              <option value="10:00">10:00</option>
+              <option value="11:00">11:00</option>
+              <option value="14:00">14:00</option>
+              <option value="15:00">15:00</option>
+              <option value="16:00">16:00</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label data-fr="Message (optionnel)" data-ar="رسالة (اختياري)">Message (optionnel)</label>
+          <textarea name="message" rows="3"></textarea>
+        </div>
+
+        <div class="submit-row">
+          <button type="submit" class="btn btn-primary" data-fr="Envoyer la demande" data-ar="إرسال الطلب">Envoyer la demande</button>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============== FAQ ============== -->
+  <section id="faq">
+    <div class="container">
+      <h2 class="section-title" data-fr="Questions fréquentes" data-ar="الأسئلة الشائعة">Questions fréquentes</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" type="button" data-fr="Comment prendre rendez-vous ?" data-ar="كيف أحجز موعدًا؟">Comment prendre rendez-vous ?</button>
+          <div class="faq-answer"><p data-fr="Via le formulaire ci-dessus ou par téléphone." data-ar="عبر الاستمارة أعلاه أو بالهاتف.">Via le formulaire ci-dessus ou par téléphone.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" data-fr="La CNAS est-elle acceptée ?" data-ar="هل يتم قبول CNAS؟">La CNAS est-elle acceptée ?</button>
+          <div class="faq-answer"><p data-fr="Oui, documents standard acceptés. À confirmer avec le cabinet." data-ar="نعم، الوثائق المعتادة مقبولة.">Oui, documents standard acceptés. À confirmer avec le cabinet.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" data-fr="Quels moyens de paiement ?" data-ar="ما وسائل الدفع؟">Quels moyens de paiement ?</button>
+          <div class="faq-answer"><p data-fr="Espèces, CCP, BaridiMob." data-ar="نقدًا، CCP، بريدي موب.">Espèces, CCP, BaridiMob.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== HOURS ============== -->
+  <section class="hours">
+    <div class="container">
+      <h2 class="section-title" data-fr="Horaires d'ouverture" data-ar="ساعات العمل">Horaires d'ouverture</h2>
+      <table class="hours-table">
+        <tbody></tbody>
+      </table>
+      <div class="clock-status" role="status"></div>
+    </div>
+  </section>
+
+  <!-- ============== CONTACT ============== -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title" data-fr="Contact" data-ar="اتصل بنا">Contact</h2>
+      <div class="contact-grid">
+        <ul class="contact-info">
+          <li><strong data-fr="Adresse" data-ar="العنوان">Adresse</strong><br />Adresse complète, Ville</li>
+          <li><strong data-fr="Téléphone" data-ar="الهاتف">Téléphone</strong><br /><a href="tel:+213XXXXXXXXX">0XXX XX XX XX</a></li>
+          <li><strong data-fr="Email" data-ar="البريد">Email</strong><br /><a href="mailto:contact@domain.tld">contact@domain.tld</a></li>
+          <li><strong data-fr="WhatsApp" data-ar="واتساب">WhatsApp</strong><br /><a href="https://wa.me/213XXXXXXXXX">+213 XXX XX XX XX</a></li>
+        </ul>
+        <div class="map-embed">
+          <iframe src="https://www.google.com/maps/embed?pb=..." loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Carte du cabinet"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="cols">
+        <div>
+          <h4 data-fr="Cabinet" data-ar="العيادة">Cabinet</h4>
+          <p>Nom du Cabinet<br />Adresse, Ville</p>
+        </div>
+        <div>
+          <h4 data-fr="Contact" data-ar="اتصل">Contact</h4>
+          <p><a href="tel:+213XXXXXXXXX">0XXX XX XX XX</a><br /><a href="mailto:contact@domain.tld">contact@domain.tld</a></p>
+        </div>
+        <div>
+          <h4 data-fr="Liens" data-ar="روابط">Liens</h4>
+          <p>
+            <a href="#services" data-fr="Services" data-ar="الخدمات">Services</a><br />
+            <a href="#faq" data-fr="FAQ" data-ar="أسئلة">FAQ</a><br />
+            <a href="#appointment" data-fr="Rendez-vous" data-ar="موعد">Rendez-vous</a>
+          </p>
+        </div>
+      </div>
+      <div class="copy">
+        © <span id="year"></span> Nom du Cabinet. <span data-fr="Site par Ralong." data-ar="موقع من إنتاج Ralong.">Site par Ralong.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Per-client config (git-ignored) -->
+  <script src="./config.local.js"></script>
+
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- Site logic -->
+  <script src="./assets/js/main.js"></script>
+
+  <!-- Footer year -->
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

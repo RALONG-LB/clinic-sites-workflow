@@ -1,0 +1,49 @@
+# ============================================================
+# Ralong — clinic-sites-workflow
+# Hard rules:
+#   1. API keys and per-client secrets NEVER get committed.
+#   2. Per-client config files NEVER get committed.
+# ============================================================
+
+# Per-client config — holds EmailJS keys, Callmebot keys, clinic phone/email/etc.
+config.local.js
+**/config.local.js
+
+# Environment files
+*.env
+.env
+.env.*
+
+# Per-client secrets folder (reserved for contracts, invoice PDFs, private notes)
+clients/*/secrets/
+clients/*/backups/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editor noise
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build artifacts (defensive — we don't build, but just in case)
+node_modules/
+dist/
+build/
+.cache/
+
+# Archive files
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz

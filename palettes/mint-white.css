@@ -1,0 +1,29 @@
+/* Palette: mint-white
+   Specialty fit: dentistes, orthodontie, hygiène dentaire
+   Mood: freshness, cleanliness, brightness
+   Translation note: "dentistes" = dentists */
+
+:root {
+  --color-primary: #3ec7a8;
+  --color-primary-dark: #23957c;
+  --color-primary-light: #8ee3d0;
+
+  --color-secondary: #1f3d3a;
+  --color-secondary-dark: #0f2523;
+  --color-secondary-light: #396460;
+
+  --color-accent: #ffb703;
+
+  --color-bg: #ffffff;
+  --color-bg-alt: #f3fcf9;
+  --color-bg-muted: #e3f5ef;
+
+  --color-text: #102723;
+  --color-text-muted: #4a6863;
+  --color-text-inverse: #ffffff;
+
+  --color-border: #cfe8e0;
+  --color-success: #2fa06d;
+  --color-warning: #d98f00;
+  --color-error: #c44040;
+}
