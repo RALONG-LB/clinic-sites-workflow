@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<base href="./"/>
+<meta name="description" content="Health Clinic - عيادة الصحة | Dr. Siari Ramzi | Consultations, Urgences, Echographie a Mila, Algerie. Ouvert 08h-00h, 7j/7."/>
+<meta property="og:title" content="Health Clinic - Dr. Siari Ramzi | Mila, Algerie"/>
+<meta property="og:description" content="Soins medicaux complets a Mila. Ouvert 08h-00h, 7j/7. Urgences, Echographie, Analyses, Consultations."/>
+<title>Health Clinic - عيادة الصحة | Dr. Siari Ramzi | Mila</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./assets/css/styles.css"/>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="display:none" aria-hidden="true" focusable="false">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.19 19 19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-stethoscope" viewBox="0 0 24 24"><path d="M4 3v5a4 4 0 0 0 4 4h2a4 4 0 0 0 4-4V3"/><path d="M8 21a4 4 0 0 0 8 0v-3"/><circle cx="20" cy="10" r="2"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 2v6l-5.5 9.5A3 3 0 0 0 7.1 22h9.8a3 3 0 0 0 2.6-4.5L14 8V2"/><path d="M8 14h8"/></symbol>
+  <symbol id="i-syringe" viewBox="0 0 24 24"><path d="M14 3l7 7"/><path d="M5 12l7 7"/><path d="M19 8l-7 7"/><path d="M3 21l4-4"/><path d="M16 3l-3 3"/></symbol>
+  <symbol id="i-heart-pulse" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/><polyline points="3 13 7 13 10 6 13 18 16 13 21 13"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 10v11h14V10"/></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 8h11a2 2 0 1 0-2-2"/><path d="M3 12h15a2 2 0 1 1-2 2"/><path d="M3 16h9a2 2 0 1 0-2 2"/></symbol>
+  <symbol id="i-activity" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 4.2l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-2.8l-8-14a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M4.93 19.07l1.41-1.41"/><path d="M17.66 6.34l1.41-1.41"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></symbol>
+  <symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M12 2l7 4v6c0 5-3.5 9-7 10-3.5-1-7-5-7-10V6l7-4z"/><polyline points="9 12 11 14 15 10"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.6 13.4L12 22l-10-10V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v3a5 5 0 0 1-10 0V4z"/><path d="M17 6h3a3 3 0 0 1-3 3"/><path d="M7 6H4a3 3 0 0 0 3 3"/></symbol>
+  <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 8.5-8.5h.5a8.5 8.5 0 0 1 8 8v.5z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 0 20a15.3 15.3 0 0 1 0-20z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 7h1M9 11h1M9 15h1M14 7h1M14 11h1M14 15h1"/><path d="M7 21v-4h10v4"/></symbol>
+  <symbol id="i-graduation" viewBox="0 0 24 24"><path d="M22 10l-10 5L2 10l10-5 10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></symbol>
+  <symbol id="i-cookie" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9 4 4 0 0 0 4 4 4 4 0 0 0 4 4z"/><circle cx="8.5" cy="8.5" r="1"/><circle cx="15.5" cy="15.5" r="1"/><circle cx="7.5" cy="14.5" r="1"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 16.8 5.5 21 7.5 13.5 2 9 9 9 12 2"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2-3 4"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
+</svg>
+
+<div id="loader">
+  <div class="l-row">
+    <div class="l-ico" style="overflow:hidden;padding:0"><img src="./assets/images/logo-primary.png" alt="Health Clinic Logo" style="width:100%;height:100%;object-fit:cover"/></div>
+    <div class="l-name">
+      <strong>Health Clinic</strong>
+      <span>&#1593;&#1610;&#1575;&#1583;&#1577; &#1575;&#1604;&#1589;&#1581;&#1577; &middot; Mila, Algerie</span>
+    </div>
+  </div>
+  <div class="l-bar"><div class="l-prog"></div></div>
+</div>
+
+<div id="spb"></div>
+
+<div class="movl" id="movl"></div>
+<nav class="mm" id="mm" aria-hidden="true" aria-label="Navigation mobile">
+  <a href="#services" onclick="cM()"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-stethoscope"/></svg> <span class="fr-t">Services</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">الخدمات</span></a>
+  <a href="#about" onclick="cM()"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-stethoscope"/></svg> <span class="fr-t">A Propos</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">من نحن</span></a>
+  <a href="#testimonials" onclick="cM()"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg> <span class="fr-t">Avis Patients</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">آراء المرضى</span></a>
+  <a href="#appointment" onclick="cM()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> <span class="fr-t">Rendez-vous</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">حجز موعد</span></a>
+  <a href="#faq" onclick="cM()"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-help"/></svg> <span class="fr-t">FAQ</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">الأسئلة</span></a>
+  <a href="#horaires" onclick="cM()"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-clock"/></svg> <span class="fr-t">Horaires</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">الأوقات</span></a>
+  <a href="#contact" onclick="cM()"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-map-pin"/></svg> <span class="fr-t">Contact</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">اتصل بنا</span></a>
+  <button class="lbtn mm-lbtn" onclick="tL()" id="mlbtn" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-globe"/></svg> عربي</button>
+  <div style="margin-top:1rem"><a href="tel:0795999442" class="btn btn-t" style="width:100%;justify-content:center;border-radius:12px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0795 99 94 42</a></div>
+</nav>
+
+<div class="topbar">
+  <div class="tb-l">
+    <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Hay Ben Mouamer, pres du Registre Commercial, Mila</span>
+    <span class="tbsp">|</span>
+    <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Ouvert 08:00&ndash;00:00 &middot; 7j/7</span>
+  </div>
+  <div class="tb-r">
+    <a href="tel:0795999442"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0795 99 94 42</a>
+    <span class="tbsp">|</span>
+    <a href="tel:0673518084"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0673 51 80 84</a>
+    <span class="tbsp">|</span>
+    <a href="tel:0314293338"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 031 42 93 38</a>
+    <span class="tbsp">|</span>
+    <a href="https://www.facebook.com/share/18hEHCYJL5/" target="_blank" rel="noopener noreferrer"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg> Facebook</a>
+  </div>
+</div>
+
+<header id="hdr">
+  <a class="logo" href="#">
+    <div class="lm" style="overflow:hidden;padding:0">
+      <img src="./assets/images/logo-primary.png" alt="Health Clinic Logo"/>
+    </div>
+    <div class="lt"><strong>Health Clinic</strong><em>&#1593;&#1610;&#1575;&#1583;&#1577; &#1575;&#1604;&#1589;&#1581;&#1577;</em></div>
+  </a>
+  <nav class="mn">
+    <a href="#services">Services</a>
+    <a href="#about">A Propos</a>
+    <a href="#testimonials">Avis</a>
+    <a href="#appointment">Rendez-vous</a>
+    <a href="#faq">FAQ</a>
+    <a href="#horaires">Horaires</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nact">
+    <button class="lbtn" onclick="tL()" id="lbtn"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-globe"/></svg> &#1593;&#1585;&#1576;&#1610;</button>
+    <a href="tel:0795999442" class="btn btn-t"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Appeler</a>
+    <button class="hbg" id="hbg" type="button" onclick="tM()" aria-label="Ouvrir le menu" aria-controls="mm" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hc1"></div><div class="hc2"></div><div class="hc3"></div>
+  <div>
+    <div class="hey"><span class="ldot"></span> <span class="fr-t">Ouvert maintenant &middot; Urgences 7j/7</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1605;&#1601;&#1578;&#1608;&#1581; &#1575;&#1604;&#1570;&#1606; &middot; &#1575;&#1587;&#1578;&#1593;&#1580;&#1575;&#1604;&#1575;&#1578; 7 &#1571;&#1610;&#1575;&#1605;</span></div>
+    <h1><span class="fr-t">Votre sante,<br/><span class="ac">notre priorite.</span></span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1589;&#1581;&#1578;&#1603;<br/><span class="ac">&#1571;&#1608;&#1604;&#1608;&#1610;&#1578;&#1606;&#1575;.</span></span></h1>
+    <p class="h-ar fr-t">&#1593;&#1610;&#1575;&#1583;&#1577; &#1575;&#1604;&#1589;&#1581;&#1577; &mdash; &#1575;&#1604;&#1583;&#1603;&#1578;&#1608;&#1585; &#1587;&#1610;&#1575;&#1585;&#1610; &#1585;&#1605;&#1586;&#1610;</p>
+    <p class="h-ar ar-t" style="display:none">Health Clinic &mdash; Dr. Siari Ramzi</p>
+    <p class="h-desc fr-t">Consultations generales, echographies, analyses medicales et suivi personnalise dans un cadre moderne et rassurant.</p>
+    <p class="h-desc ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1575;&#1587;&#1578;&#1588;&#1575;&#1585;&#1575;&#1578; &#1593;&#1575;&#1605;&#1577;&#1548; &#1573;&#1610;&#1603;&#1608;&#1594;&#1585;&#1575;&#1601;&#1610;&#1575;&#1548; &#1578;&#1581;&#1575;&#1604;&#1610;&#1604; &#1608;&#1605;&#1578;&#1575;&#1576;&#1593;&#1577; &#1591;&#1576;&#1610;&#1577; &#1576;&#1585;&#1608;&#1581; &#1581;&#1583;&#1610;&#1579;&#1577; &#1608;&#1605;&#1591;&#1605;&#1574;&#1606;&#1577;.</p>
+    <div class="h-act">
+      <a href="tel:0795999442" class="btn btn-t btn-lg"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>  <span class="fr-t">Appeler maintenant</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1575;&#1578;&#1589;&#1604; &#1575;&#1604;&#1570;&#1606;</span></a>
+      <a href="#appointment" class="btn btn-o btn-lg"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-calendar"/></svg>  <span class="fr-t">Rendez-vous</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1581;&#1580;&#1586; &#1605;&#1608;&#1593;&#1583;</span></a>
+    </div>
+    <div class="h-trust">
+      <div class="tavs"><span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-users"/></svg></span><span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-users"/></svg></span><span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-users"/></svg></span><span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-users"/></svg></span></div>
+      <div class="ttxt"><strong class="fr-t">Des centaines de patients</strong><strong class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1605;&#1574;&#1575;&#1578; &#1575;&#1604;&#1605;&#1585;&#1590;&#1609;</strong><br/><span class="fr-t">font confiance a la clinique chaque mois</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1610;&#1579;&#1602;&#1608;&#1606; &#1576;&#1575;&#1604;&#1593;&#1610;&#1575;&#1583;&#1577; &#1603;&#1604; &#1588;&#1607;&#1585;</span></div>
+    </div>
+  </div>
+  <div class="h-vis">
+    <div class="fc fc-h"><span class="big">08&ndash;00</span><span class="sml">Tous les jours</span></div>
+    <div class="fc fc-r"><div><div class="stars" style="color:#f59e0b"><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="rn">5/5</div><div class="rs">Avis patients</div></div></div>
+    <div class="h-cm">
+      <div class="h-ctop">
+        <div class="cav" style="overflow:hidden;padding:0"><img src="./assets/images/logo-primary.png" alt="Health Clinic Logo"/></div>
+        <div><h3>Health Clinic</h3><p class="sub" style="font-family:'Noto Naskh Arabic',serif;direction:rtl;font-size:.82rem;color:var(--teal-dk)">&#1583;. &#1587;&#1610;&#1575;&#1585;&#1610; &#1585;&#1605;&#1586;&#1610; &middot; &#1605;&#1610;&#1604;&#1577;</p></div>
+      </div>
+      <div class="csg">
+        <div class="cs"><div class="num">7/7</div><div class="lbl">Jours/sem.</div></div>
+        <div class="cs"><div class="num">16h</div><div class="lbl">Par jour</div></div>
+        <div class="cs"><div class="num">3</div><div class="lbl">Tel. lignes</div></div>
+        <div class="cs"><div class="num">8+</div><div class="lbl">Services</div></div>
+      </div>
+      <div class="csvc"><span class="chip">Echographie</span><span class="chip">Analyse</span><span class="chip">Perfusion</span></div>
+    </div>
+    <div class="fc fc-u"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-alert"/></svg> <span>Urgences &mdash; &#1575;&#1587;&#1578;&#1593;&#1580;&#1575;&#1604;&#1575;&#1578;</span></div>
+  </div>
+  <div class="cnam rv" style="margin-top:2rem">
+    <span style="font-size:2rem"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-building"/></svg></span>
+    <div><p class="fr-t"><strong>Assurance maladie &mdash; CNAS / CASNOS</strong><br/>Contactez la clinique au <a href="tel:0795999442" style="color:var(--teal-dp);font-weight:700">0795 99 94 42</a> pour toute question relative a la prise en charge et au remboursement.</p><p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl"><strong>&#1575;&#1604;&#1578;&#1571;&#1605;&#1610;&#1606; &#1575;&#1604;&#1589;&#1581;&#1610; &mdash; CNAS / CASNOS</strong><br/>&#1575;&#1578;&#1589;&#1604; &#1576;&#1575;&#1604;&#1593;&#1610;&#1575;&#1583;&#1577; &#1593;&#1604;&#1609; <a href="tel:0795999442" style="color:var(--teal-dp);font-weight:700">0795 99 94 42</a> &#1604;&#1571;&#1610; &#1587;&#1572;&#1575;&#1604; &#1581;&#1608;&#1604; &#1575;&#1604;&#1578;&#1594;&#1591;&#1610;&#1577; &#1608;&#1575;&#1604;&#1575;&#1587;&#1578;&#1585;&#1583;&#1575;&#1583;.</p></div>
+</section>
+
+<!-- URGENCES STRIP -->
+<div class="ustrip">
+  <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg> <strong>URGENCES MEDICALES</strong> &mdash; &#1575;&#1587;&#1578;&#1593;&#1580;&#1575;&#1604;&#1575;&#1578; &#1591;&#1576;&#1610;&#1577;</span>
+  <div class="usep"></div><a href="tel:0795999442"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0795 99 94 42</a>
+  <div class="usep"></div><a href="tel:0673518084"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0673 51 80 84</a>
+  <div class="usep"></div>
+  <a href="tel:0314293338"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 031 42 93 38</a>
+  <div class="usep"></div><span>Ouvert jusqu'a minuit &middot; 7j/7</span>
+</div>
+
+<!-- STATS -->
+<div class="stats-row">
+  <div class="st-i rv"><span class="num" data-t="16">0</span><div class="lbl">Heures d'ouverture / jour</div><div class="ar">&#1587;&#1575;&#1593;&#1577; &#1610;&#1608;&#1605;&#1610;&#1575;&#1611;</div></div>
+  <div class="st-i rv d1"><span class="num" data-t="7">0</span><div class="lbl">Jours par semaine</div><div class="ar">&#1571;&#1610;&#1575;&#1605; &#1601;&#1610; &#1575;&#1604;&#1571;&#1587;&#1576;&#1608;&#1593;</div></div>
+  <div class="st-i rv d2"><span class="num" data-t="8">0</span><div class="lbl">Services medicaux</div><div class="ar">&#1582;&#1583;&#1605;&#1577; &#1591;&#1576;&#1610;&#1577;</div></div>
+  <div class="st-i rv d3"><span class="num" data-t="2">0</span><div class="lbl">Numeros d'urgence</div><div class="ar">&#1582;&#1591; &#1575;&#1587;&#1578;&#1593;&#1580;&#1575;&#1604;&#1575;&#1578;</div></div>
+</div>
+
+<!-- SERVICES -->
+<section class="sec sec-alt" id="services">
+  <div class="sh rv"><span class="ey">Nos Services &mdash; &#1582;&#1583;&#1605;&#1575;&#1578;&#1606;&#1575;</span><h2 class="st"><span class="fr-t">Des soins complets <em>et accessibles</em> pour toute la famille.</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">رعاية متكاملة <em>وفي متناول الجميع</em> لكل العائلة.</span></h2><p class="ss fr-t">Hommes, femmes et enfants &mdash; une prise en charge adaptee a chaque patient dans un cadre moderne.</p><p class="ss ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">للرجال والنساء والأطفال، مع رعاية مناسبة لكل مريض داخل إطار حديث ومريح.</p><p class="ss fr-t">Tarifs clairs et raisonnables. Contactez-nous pour toute question specifique.</p><p class="ss ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">أسعار واضحة ومعقولة. تواصلوا معنا لأي استفسار خاص.</p></div>
+  <div class="sg">
+    <div class="svc rv d1">
+      <div class="si"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-activity"/></svg></div>
+      <h3><span class="fr-t">Echographie</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1573;&#1610;&#1603;&#1608;&#1594;&#1585;&#1575;&#1601;&#1610;&#1575;</span></h3>
+      <p class="fr-t">Echographie abdominale, pelvienne et obstetricale sur place avec equipement medical moderne.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">إيكوغرافيا بطنية وحوضية وتوليدية داخل العيادة باستعمال تجهيز طبي حديث.</p>
+      <div class="stag"><span class="chip"><span class="fr-t">Sur place</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">في العيادة</span></span></div>
+    </div>
+    <div class="svc rv d2">
+      <div class="si"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-flask"/></svg></div>
+      <h3><span class="fr-t">Analyses Medicales</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1578;&#1581;&#1575;&#1604;&#1610;&#1604; &#1591;&#1576;&#1610;&#1577;</span></h3>
+      <p class="fr-t">Bilan sanguin complet, NFS, glycemie, bilan lipidique, serologies et autres analyses en clinique.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">تحاليل دم كاملة وNFS ونسبة السكر والدهون والسيرولوجيا وتحاليل أخرى داخل العيادة.</p>
+      <div class="stag"><span class="chip"><span class="fr-t">Resultats rapides</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">نتائج سريعة</span></span></div>
+    </div>
+    <div class="svc rv d3">
+      <div class="si"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-syringe"/></svg></div>
+      <h3><span class="fr-t">Perfusion &amp; Injection</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1578;&#1594;&#1584;&#1610;&#1577; &#1608;&#1585;&#1610;&#1583;&#1610;&#1577; &#1608;&#1581;&#1602;&#1606;</span></h3>
+      <p class="fr-t">Pose de perfusion IV, injections intramusculaires et intraveineuses dans un cadre sterile et securise.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">تركيب المصل والحقن العضلية والوريدية داخل بيئة معقمة وآمنة.</p>
+      <div class="stag"><span class="chip"><span class="fr-t">Sterile &amp; Securise</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">معقم وآمن</span></span></div>
+    </div>
+    <div class="svc rv d1">
+      <div class="si"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-stethoscope"/></svg></div>
+      <h3><span class="fr-t">Consultations Generales</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1575;&#1587;&#1578;&#1588;&#1575;&#1585;&#1575;&#1578; &#1591;&#1576;&#1610;&#1577;</span></h3>
+      <p class="fr-t">Medecine generale pour hommes, femmes et enfants. Diagnostic, prescription et suivi personnalise.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">طب عام للرجال والنساء والأطفال مع تشخيص ووصفات ومتابعة شخصية.</p>
+      <div class="stag"><span class="chip"><span class="fr-t">Tous ages</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">كل الأعمار</span></span></div>
+    </div>
+    <div class="svc rv d2">
+      <div class="si"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-heart-pulse"/></svg></div>
+      <h3><span class="fr-t">Maladies Chroniques</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1575;&#1604;&#1571;&#1605;&#1585;&#1575;&#1590; &#1575;&#1604;&#1605;&#1586;&#1605;&#1606;&#1577;</span></h3>
+      <p class="fr-t">Suivi regulier : diabete, HTA, asthme, maladies cardiovasculaires et autres pathologies.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">متابعة منتظمة لمرضى السكري وارتفاع الضغط والربو وأمراض القلب وغيرها من الحالات المزمنة.</p>
+      <div class="stag"><span class="chip"><span class="fr-t">Suivi personnalise</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">متابعة شخصية</span></span></div>
+    </div>
+    <div class="svc rv d3">
+      <div class="si"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-home"/></svg></div>
+      <h3><span class="fr-t">Visites a Domicile</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1601;&#1581;&#1608;&#1589;&#1575;&#1578; &#1605;&#1606;&#1586;&#1604;&#1610;&#1577;</span></h3>
+      <p class="fr-t">Deplacement a domicile pour les patients a mobilite reduite, personnes agees ou en convalescence.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">تنقل إلى المنزل للمرضى محدودي الحركة وكبار السن أو خلال فترة النقاهة.</p>
+      <div class="stag"><span class="chip"><span class="fr-t">Sur demande</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">عند الطلب</span></span></div>
+    </div>
+    <div class="svc rv d1">
+      <div class="si"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-wind"/></svg></div>
+      <h3><span class="fr-t">Nebulisation</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1593;&#1604;&#1575;&#1580; &#1576;&#1575;&#1604;&#1576;&#1582;&#1575;&#1585;</span></h3>
+      <p class="fr-t">Traitement par nebulisation pour asthme, bronchite, BPCO et autres pathologies respiratoires.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">علاج بالبخار للربو والتهاب القصبات ومرض الانسداد الرئوي وحالات تنفسية أخرى.</p>
+      <div class="stag"><span class="chip"><span class="fr-t">Respiratoire</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">تنفسي</span></span></div>
+    </div>
+    <div class="svc rv d2">
+      <div class="si"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-activity"/></svg></div>
+      <h3><span class="fr-t">ECG &mdash; Electrocardiogramme</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1578;&#1582;&#1591;&#1610;&#1591; &#1575;&#1604;&#1602;&#1604;&#1576;</span></h3>
+      <p class="fr-t">Enregistrement de l'activite electrique du coeur pour depistage et suivi cardiologique rapide.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">تسجيل النشاط الكهربائي للقلب من أجل الكشف المبكر والمتابعة القلبية السريعة.</p>
+      <div class="stag"><span class="chip"><span class="fr-t">Cardiologie</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">قلب</span></span></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="ag">
+    <div class="rv" style="position:relative">
+      <div class="dc">
+        <p class="dbg">Medecin Generaliste &middot; &#1591;&#1576;&#1610;&#1576; &#1593;&#1575;&#1605;</p>
+        <h2>Dr. Siari Ramzi</h2>
+        <p class="an">&#1575;&#1604;&#1583;&#1603;&#1578;&#1608;&#1585; &#1587;&#1610;&#1575;&#1585;&#1610; &#1585;&#1605;&#1586;&#1610;</p>
+        <p class="fr-t">Medecin generaliste experimente, le Dr. Siari Ramzi vous accueille avec une approche claire, attentive et personnalisee pour chaque patient.</p>
+        <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1591;&#1576;&#1610;&#1576; &#1593;&#1575;&#1605; &#1584;&#1608; &#1582;&#1576;&#1585;&#1577;&#1548; &#1610;&#1585;&#1581;&#1576; &#1576;&#1603;&#1605; &#1575;&#1604;&#1583;&#1603;&#1578;&#1608;&#1585; &#1587;&#1610;&#1575;&#1585;&#1610; &#1585;&#1605;&#1586;&#1610; &#1576;&#1571;&#1587;&#1604;&#1608;&#1576; &#1608;&#1575;&#1590;&#1581; &#1608;&#1575;&#1607;&#1578;&#1605;&#1575;&#1605; &#1588;&#1582;&#1589;&#1610; &#1604;&#1603;&#1604; &#1605;&#1585;&#1610;&#1590;.</p>
+        <div class="dcr">
+          <span class="cc"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-graduation"/></svg> Medecin Generaliste</span>
+          <span class="cc"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-map-pin"/></svg> Hay Ben Mouamer, pres du Registre Commercial, Mila</span>
+          <span class="cc"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-building"/></svg> Clinique Privee</span>
+        </div>
+        <div class="da">
+          <a href="tel:0795999442" class="btn btn-g"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg> 0795 99 94 42</a>
+          <a href="#appointment" class="btn btn-g"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-calendar"/></svg> <span class="fr-t">Rendez-vous</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1581;&#1580;&#1586; &#1605;&#1608;&#1593;&#1583;</span></a>
+        </div>
+      </div>
+      <div class="fq2"><span class="qn">7/7</span><div class="ql">Disponible</div></div>
+    </div>
+    <div class="rv d2">
+      <span class="ey">A Propos &mdash; &#1605;&#1606; &#1606;&#1581;&#1606;</span>
+      <h2 class="st">Une clinique <em>moderne</em><br/>au coeur de Mila.</h2>
+      <p class="ss fr-t">Health Clinic vous offre une prise en charge medicale complete dans un environnement equipe des dernieres technologies. Notre mission : rendre les soins accessibles, rapides et humains.</p>
+      <p class="ss ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1593;&#1610;&#1575;&#1583;&#1577; &#1575;&#1604;&#1589;&#1581;&#1577; &#1578;&#1602;&#1583;&#1605; &#1585;&#1593;&#1575;&#1610;&#1577; &#1591;&#1576;&#1610;&#1577; &#1605;&#1578;&#1603;&#1575;&#1605;&#1604;&#1577; &#1601;&#1610; &#1576;&#1610;&#1574;&#1577; &#1605;&#1580;&#1607;&#1586;&#1577; &#1576;&#1571;&#1581;&#1583;&#1579; &#1575;&#1604;&#1578;&#1602;&#1606;&#1610;&#1575;&#1578;.</p>
+      <div class="afs" style="margin-top:2rem">
+        <div class="af">
+          <div class="afi"><svg class="icon icon-md" aria-hidden="true"><use href="#i-clock"/></svg></div>
+          <div class="aft"><strong class="fr-t">Amplitude horaire maximale</strong><strong class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1571;&#1591;&#1608;&#1604; &#1587;&#1575;&#1593;&#1575;&#1578; &#1593;&#1605;&#1604;</strong><span class="fr-t">Une large amplitude pour consulter sans bouleverser votre journee.</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1587;&#1575;&#1593;&#1575;&#1578; &#1605;&#1585;&#1606;&#1577; &#1578;&#1587;&#1605;&#1581; &#1604;&#1603; &#1576;&#1575;&#1604;&#1605;&#1585;&#1575;&#1580;&#1593;&#1577; &#1576;&#1587;&#1607;&#1608;&#1604;&#1577;.</span></div>
+        </div>
+        <div class="af">
+          <div class="afi"><svg class="icon icon-md" aria-hidden="true"><use href="#i-activity"/></svg></div>
+          <div class="aft"><strong class="fr-t">Equipements medicaux modernes</strong><strong class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1578;&#1580;&#1607;&#1610;&#1586;&#1575;&#1578; &#1591;&#1576;&#1610;&#1577; &#1581;&#1583;&#1610;&#1579;&#1577;</strong><span class="fr-t">Echographe, ECG, laboratoire d'analyses et materiel medical de pointe sur place.</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1580;&#1607;&#1575;&#1586; &#1573;&#1610;&#1603;&#1608;&#1548; &#1578;&#1582;&#1591;&#1610;&#1591; &#1602;&#1604;&#1576;&#1548; &#1605;&#1582;&#1576;&#1585; &#1578;&#1581;&#1575;&#1604;&#1610;&#1604; &#1593;&#1604;&#1609; &#1585;&#1575;&#1587; &#1575;&#1604;&#1605;&#1603;&#1575;&#1606;.</span></div>
+        </div>
+        <div class="af">
+          <div class="afi"><svg class="icon icon-md" aria-hidden="true"><use href="#i-users"/></svg></div>
+          <div class="aft"><strong class="fr-t">Approche centree patient</strong><strong class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1585;&#1593;&#1575;&#1610;&#1577; &#1605;&#1578;&#1605;&#1581;&#1608;&#1585;&#1577; &#1581;&#1608;&#1604; &#1575;&#1604;&#1605;&#1585;&#1610;&#1590;</strong><span class="fr-t">Ecoute, respect et suivi rigoureux de chaque patient. Vous n'etes pas un numero.</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1575;&#1604;&#1575;&#1587;&#1578;&#1605;&#1575;&#1593; &#1608;&#1575;&#1604;&#1575;&#1581;&#1578;&#1585;&#1575;&#1605; &#1608;&#1605;&#1578;&#1575;&#1576;&#1593;&#1577; &#1583;&#1602;&#1610;&#1602;&#1577; &#1604;&#1603;&#1604; &#1605;&#1585;&#1610;&#1590;.</span></div>
+        </div>
+        <div class="af">
+          <div class="afi"><svg class="icon icon-md" aria-hidden="true"><use href="#i-alert"/></svg></div>
+          <div class="aft"><strong class="fr-t">Urgences sans rendez-vous</strong><strong class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1575;&#1587;&#1578;&#1593;&#1580;&#1575;&#1604;&#1575;&#1578; &#1576;&#1583;&#1608;&#1606; &#1605;&#1608;&#1593;&#1583;</strong><span class="fr-t">Les urgences sont prises en charge immediatement sans rendez-vous prealable.</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1575;&#1604;&#1581;&#1575;&#1604;&#1575;&#1578; &#1575;&#1604;&#1591;&#1575;&#1585;&#1574;&#1577; &#1578;&#1593;&#1575;&#1604;&#1580; &#1601;&#1608;&#1585;&#1575;&#1611; &#1576;&#1583;&#1608;&#1606; &#1605;&#1608;&#1593;&#1583; &#1605;&#1587;&#1576;&#1602;.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- WHY -->
+<section class="sec sec-dk" id="why">
+  <div class="sh shc rv"><span class="ey ey-d">Pourquoi nous choisir &mdash; &#1604;&#1605;&#1575;&#1584;&#1575; &#1606;&#1581;&#1606;</span><h2 class="st st-l">Ce qui nous <em>distingue.</em></h2></div>
+  <div class="wg" style="margin-top:3rem">
+    <div class="wc rv">
+      <span class="wi"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-trophy"/></svg></span>
+      <h3 class="fr-t">Qualite garantie</h3>
+      <h3 class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1580;&#1608;&#1583;&#1577; &#1605;&#1590;&#1605;&#1608;&#1606;&#1577;</h3>
+      <p class="fr-t">Soins medicaux de qualite avec du materiel certifie et des protocoles rigoureux.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1585;&#1593;&#1575;&#1610;&#1577; &#1589;&#1581;&#1610;&#1577; &#1576;&#1605;&#1593;&#1583;&#1575;&#1578; &#1605;&#1593;&#1578;&#1605;&#1583;&#1577; &#1608;&#1576;&#1585;&#1608;&#1578;&#1608;&#1603;&#1608;&#1604;&#1575;&#1578; &#1589;&#1575;&#1585;&#1605;&#1577;.</p>
+    </div>
+    <div class="wc rv d1">
+      <span class="wi"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-bolt"/></svg></span>
+      <h3 class="fr-t">Rapidite d'intervention</h3>
+      <h3 class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1587;&#1585;&#1593;&#1577; &#1575;&#1604;&#1578;&#1583;&#1582;&#1604;</h3>
+      <p class="fr-t">Temps d'attente minimise. Prise en charge rapide des urgences et consultations.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1608;&#1602;&#1578; &#1575;&#1606;&#1578;&#1592;&#1575;&#1585; &#1571;&#1583;&#1606;&#1609;. &#1578;&#1583;&#1582;&#1604; &#1587;&#1585;&#1610;&#1593; &#1604;&#1604;&#1581;&#1575;&#1604;&#1575;&#1578; &#1575;&#1604;&#1591;&#1575;&#1585;&#1574;&#1577;.</p>
+    </div>
+    <div class="wc rv d2">
+      <span class="wi"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-tag"/></svg></span>
+      <h3 class="fr-t">Tarifs accessibles</h3>
+      <h3 class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1571;&#1587;&#1593;&#1575;&#1585; &#1601;&#1610; &#1605;&#1578;&#1606;&#1575;&#1608;&#1604; &#1575;&#1604;&#1580;&#1605;&#1610;&#1593;</h3>
+      <p class="fr-t">Des soins abordables pour tous, avec des tarifs raisonnables et transparents.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1585;&#1593;&#1575;&#1610;&#1577; &#1576;&#1571;&#1587;&#1593;&#1575;&#1585; &#1605;&#1593;&#1602;&#1608;&#1604;&#1577; &#1608;&#1588;&#1601;&#1575;&#1601;&#1577; &#1601;&#1610; &#1605;&#1578;&#1606;&#1575;&#1608;&#1604; &#1575;&#1604;&#1580;&#1605;&#1610;&#1593;.</p>
+    </div>
+    <div class="wc rv d1">
+      <span class="wi"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-moon"/></svg></span>
+      <h3 class="fr-t">Ouverts le soir</h3>
+      <h3 class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1605;&#1601;&#1578;&#1608;&#1581; &#1605;&#1587;&#1575;&#1569;</h3>
+      <p class="fr-t">Des consultations disponibles en fin de journee pour plus de souplesse.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1575;&#1587;&#1578;&#1588;&#1575;&#1585;&#1575;&#1578; &#1605;&#1587;&#1575;&#1574;&#1610;&#1577; &#1604;&#1605;&#1586;&#1610;&#1583; &#1605;&#1606; &#1575;&#1604;&#1605;&#1585;&#1608;&#1606;&#1577;.</p>
+    </div>
+    <div class="wc rv d2">
+      <span class="wi"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-users"/></svg></span>
+      <h3 class="fr-t">Pour toute la famille</h3>
+      <h3 class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1604;&#1604;&#1593;&#1575;&#1574;&#1604;&#1577; &#1576;&#1571;&#1603;&#1605;&#1604;&#1607;&#1575;</h3>
+      <p class="fr-t">Nourrissons, enfants, adultes et personnes agees &mdash; tous bienvenus.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1575;&#1604;&#1585;&#1590;&#1593; &#1608;&#1575;&#1604;&#1571;&#1591;&#1601;&#1575;&#1604; &#1608;&#1575;&#1604;&#1576;&#1575;&#1604;&#1594;&#1610;&#1606; &#1608;&#1603;&#1576;&#1575;&#1585; &#1575;&#1604;&#1587;&#1606; &mdash; &#1580;&#1605;&#1610;&#1593;&#1607;&#1605; &#1605;&#1608;&#1590;&#1593; &#1578;&#1585;&#1581;&#1610;&#1576;.</p>
+    </div>
+    <div class="wc rv d3">
+      <span class="wi"><svg class="icon icon-xl" aria-hidden="true"><use href="#i-lock"/></svg></span>
+      <h3 class="fr-t">Confidentialite totale</h3>
+      <h3 class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1587;&#1585;&#1610;&#1577; &#1578;&#1575;&#1605;&#1577;</h3>
+      <p class="fr-t">Secret medical strictement respecte. Vos donnees de sante restent confidentielles.</p>
+      <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1575;&#1604;&#1587;&#1585; &#1575;&#1604;&#1605;&#1607;&#1606;&#1610; &#1605;&#1581;&#1601;&#1608;&#1592; &#1578;&#1605;&#1575;&#1605;&#1575;&#1611;. &#1576;&#1610;&#1575;&#1606;&#1575;&#1578;&#1603; &#1578;&#1576;&#1602;&#1609; &#1587;&#1585;&#1610;&#1577;.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section class="sec sec-alt" id="testimonials">
+  <div class="sh rv"><span class="ey">Avis Patients &mdash; &#1570;&#1585;&#1575;&#1569; &#1575;&#1604;&#1605;&#1585;&#1590;&#1609;</span><h2 class="st">Ce que disent <em>nos patients.</em></h2><p class="ss fr-t">Des centaines de patients nous font confiance. Voici quelques temoignages authentiques.</p><p class="ss ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1605;&#1574;&#1575;&#1578; &#1575;&#1604;&#1605;&#1585;&#1590;&#1609; &#1610;&#1579;&#1602;&#1608;&#1606; &#1576;&#1606;&#1575;. &#1573;&#1604;&#1610;&#1603; &#1576;&#1593;&#1590; &#1575;&#1604;&#1588;&#1607;&#1575;&#1583;&#1575;&#1578;.</p></div>
+  <div class="ts-wrap rv">
+    <div class="ts-sl" id="tsl">
+      <div class="tc"><div class="t-st"><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="t-tx">"Clinique tres propre et bien equipee. Le docteur Siari est tres professionnel et a l'ecoute. L'echographie a ete faite immediatement sans attente. Je recommande vivement."</p><div class="t-au"><div class="t-av"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-users"/></svg></div><div><div class="t-nm">Fatima B.</div><div class="t-dt">Mila &middot; Mars 2024</div></div></div></div>
+      <div class="tc"><div class="t-st"><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="t-tx" style="font-family:'Noto Naskh Arabic',serif;direction:rtl">"&#1593;&#1610;&#1575;&#1583;&#1577; &#1605;&#1605;&#1578;&#1575;&#1586;&#1577; &#1608;&#1575;&#1604;&#1583;&#1603;&#1578;&#1608;&#1585; &#1587;&#1610;&#1575;&#1585;&#1610; &#1585;&#1605;&#1586;&#1610; &#1573;&#1606;&#1587;&#1575;&#1606; &#1605;&#1578;&#1601;&#1575;&#1606;&#1610; &#1601;&#1610; &#1593;&#1605;&#1604;&#1607;. &#1608;&#1589;&#1604;&#1578; &#1575;&#1604;&#1587;&#1575;&#1593;&#1577; 11 &#1604;&#1610;&#1604;&#1575;&#1611; &#1608;&#1602;&#1575;&#1576;&#1604;&#1578; &#1575;&#1604;&#1583;&#1603;&#1578;&#1608;&#1585; &#1601;&#1608;&#1585;&#1575;&#1611;. &#1582;&#1583;&#1605;&#1577; &#1604;&#1575; &#1605;&#1579;&#1610;&#1604; &#1604;&#1607;&#1575;."</p><div class="t-au"><div class="t-av"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-users"/></svg></div><div><div class="t-nm">Khaled M.</div><div class="t-dt">&#1605;&#1610;&#1604;&#1577; &middot; &#1601;&#1610;&#1601;&#1585;&#1610; 2024</div></div></div></div>
+      <div class="tc"><div class="t-st"><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="t-tx">"Mon fils avait une forte fievre a 22h. La clinique etait ouverte et le medecin l'a examine et traite rapidement. Soulagee de savoir qu'il y a une clinique ouverte si tard a Mila."</p><div class="t-au"><div class="t-av"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-users"/></svg></div><div><div class="t-nm">Amina K.</div><div class="t-dt">Mila &middot; Janvier 2024</div></div></div></div>
+      <div class="tc"><div class="t-st"><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="t-tx" style="font-family:'Noto Naskh Arabic',serif;direction:rtl">"&#1575;&#1604;&#1578;&#1581;&#1575;&#1604;&#1610;&#1604; &#1587;&#1585;&#1610;&#1593;&#1577; &#1608;&#1575;&#1604;&#1606;&#1578;&#1575;&#1574;&#1580; &#1583;&#1602;&#1610;&#1602;&#1577;. &#1575;&#1604;&#1605;&#1603;&#1575;&#1606; &#1606;&#1592;&#1610;&#1601; &#1580;&#1583;&#1575;&#1611; &#1608;&#1575;&#1604;&#1591;&#1575;&#1602;&#1605; &#1605;&#1581;&#1578;&#1585;&#1605;. &#1587;&#1606;&#1608;&#1575;&#1589;&#1604; &#1575;&#1604;&#1578;&#1585;&#1583;&#1583; &#1593;&#1604;&#1609; &#1607;&#1584;&#1607; &#1575;&#1604;&#1593;&#1610;&#1575;&#1583;&#1577; &#1573;&#1606; &#1588;&#1575;&#1569; &#1575;&#1604;&#1604;&#1607;."</p><div class="t-au"><div class="t-av"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-users"/></svg></div><div><div class="t-nm">Ahmed S.</div><div class="t-dt">&#1605;&#1610;&#1604;&#1577; &middot; 2023</div></div></div></div>
+      <div class="tc"><div class="t-st"><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="t-tx">"Perfusion en urgence un samedi soir. En 10 minutes j'etais pris en charge. Dr. Siari est tres competent et les locaux sont modernes. Je recommande sans hesitation."</p><div class="t-au"><div class="t-av"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-users"/></svg></div><div><div class="t-nm">Yacine D.</div><div class="t-dt">Mila &middot; Novembre 2023</div></div></div></div>
+      <div class="tc"><div class="t-st"><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" style="display:inline-block;vertical-align:middle"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="t-tx" style="font-family:'Noto Naskh Arabic',serif;direction:rtl">"&#1575;&#1604;&#1583;&#1603;&#1578;&#1608;&#1585; &#1610;&#1578;&#1603;&#1604;&#1605; &#1576;&#1604;&#1591;&#1601; &#1608;&#1610;&#1588;&#1585;&#1581; &#1603;&#1604; &#1588;&#1610;&#1569; &#1576;&#1608;&#1590;&#1608;&#1581;. &#1593;&#1610;&#1575;&#1583;&#1577; &#1606;&#1592;&#1610;&#1601;&#1577; &#1608;&#1605;&#1580;&#1607;&#1586;&#1577; &#1576;&#1571;&#1581;&#1587;&#1606; &#1575;&#1604;&#1605;&#1593;&#1583;&#1575;&#1578;. &#1585;&#1575;&#1590;&#1610; &#1580;&#1583;&#1575;&#1611; &#1593;&#1604;&#1609; &#1575;&#1604;&#1582;&#1583;&#1605;&#1577;."</p><div class="t-au"><div class="t-av"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-users"/></svg></div><div><div class="t-nm">Rami T.</div><div class="t-dt">&#1605;&#1610;&#1604;&#1577; &middot; &#1571;&#1603;&#1578;&#1608;&#1576;&#1585; 2023</div></div></div></div>
+    </div>
+    <div class="sc"><button class="sb" type="button" aria-label="Avis precedents" onclick="sl(-1)">&#8249;</button><div class="sd" id="sd"></div><button class="sb" type="button" aria-label="Avis suivants" onclick="sl(1)">&#8250;</button></div>
+  </div>
+</section>
+
+
+<!-- APPOINTMENT -->
+<section class="sec sec-alt" id="appointment">
+  <div class="apg">
+    <div class="rv">
+      <span class="ey">Rendez-vous &mdash; &#1581;&#1580;&#1586; &#1605;&#1608;&#1593;&#1583;</span>
+      <h2 class="st">Prenez rendez-vous <em>facilement.</em></h2>
+      <p class="ss fr-t">Remplissez le formulaire et nous vous confirmerons votre rendez-vous par telephone dans les plus brefs delais.</p>
+      <p class="ss ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1575;&#1605;&#1604;&#1571; &#1575;&#1604;&#1606;&#1605;&#1608;&#1584;&#1580; &#1608;&#1587;&#1606;&#1572;&#1603;&#1583; &#1605;&#1608;&#1593;&#1583;&#1603; &#1607;&#1575;&#1578;&#1601;&#1610;&#1575;&#1611; &#1601;&#1610; &#1571;&#1602;&#1585;&#1576; &#1608;&#1602;&#1578; &#1605;&#1605;&#1603;&#1606;.</p>
+      <div class="aps" style="margin-top:2rem">
+        <div class="ap-step"><div class="sn">1</div><div class="st2"><strong class="fr-t">Remplissez le formulaire</strong><strong class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1575;&#1605;&#1604;&#1571; &#1575;&#1604;&#1606;&#1605;&#1608;&#1584;&#1580;</strong><span class="fr-t">Vos informations, le service souhaite et votre preference horaire.</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1605;&#1593;&#1604;&#1608;&#1605;&#1575;&#1578;&#1603; &#1608;&#1575;&#1604;&#1582;&#1583;&#1605;&#1577; &#1575;&#1604;&#1605;&#1591;&#1604;&#1608;&#1576;&#1577; &#1608;&#1578;&#1601;&#1590;&#1610;&#1604;&#1575;&#1578;&#1603; &#1575;&#1604;&#1586;&#1605;&#1606;&#1610;&#1577;.</span></div></div>
+        <div class="ap-step"><div class="sn">2</div><div class="st2"><strong class="fr-t">Nous vous appelons</strong><strong class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1606;&#1578;&#1589;&#1604; &#1576;&#1603;</strong><span class="fr-t">Notre equipe vous contacte pour confirmer l'heure exacte.</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1601;&#1585;&#1610;&#1602;&#1606;&#1575; &#1610;&#1578;&#1589;&#1604; &#1576;&#1603; &#1604;&#1578;&#1571;&#1603;&#1610;&#1583; &#1575;&#1604;&#1608;&#1602;&#1578; &#1575;&#1604;&#1583;&#1602;&#1610;&#1602;.</span></div></div>
+        <div class="ap-step"><div class="sn">3</div><div class="st2"><strong class="fr-t">Venez a la clinique</strong><strong class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1578;&#1593;&#1575;&#1604; &#1604;&#1604;&#1593;&#1610;&#1575;&#1583;&#1577;</strong><span class="fr-t">Presentez-vous a l'heure convenue. Duree de consultation : 15-30 min.</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1575;&#1581;&#1590;&#1585; &#1601;&#1610; &#1575;&#1604;&#1608;&#1602;&#1578; &#1575;&#1604;&#1605;&#1581;&#1583;&#1583;. &#1605;&#1583;&#1577; &#1575;&#1604;&#1575;&#1587;&#1578;&#1588;&#1575;&#1585;&#1577;: 15-30 &#1583;&#1602;&#1610;&#1602;&#1577;.</span></div></div>
+      </div>
+      <div style="margin-top:2rem;padding:1.2rem;background:var(--teal-lt);border-radius:14px;border:1px solid var(--teal-md)">
+        <p style="font-size:.88rem;color:var(--teal-dp)"><strong><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg> Urgence ?</strong> N'attendez pas &mdash; appelez directement :<br/><a href="tel:0795999442" style="font-weight:700;color:var(--teal-dk)">0795 99 94 42</a> &middot; <a href="tel:0673518084" style="font-weight:700;color:var(--teal-dk)">0673 51 80 84</a></p>
+      </div>
+    </div>
+    <div class="af2 rv d2" id="afrm">
+      <h3 class="form-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-calendar"/></svg>  <span class="fr-t">Formulaire de Rendez-vous</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1606;&#1605;&#1608;&#1584;&#1580; &#1581;&#1580;&#1586; &#1605;&#1608;&#1593;&#1583;</span></h3>
+      <div class="fr">
+        <div class="fg"><label>Prenom / &#1575;&#1604;&#1575;&#1587;&#1605;</label><input type="text" placeholder="Ex: Amina" id="fp"/></div>
+        <div class="fg"><label>Nom / &#1575;&#1604;&#1604;&#1602;&#1576;</label><input type="text" placeholder="Ex: Benali" id="fn"/></div>
+      </div>
+      <div class="fg"><label>Telephone / &#1575;&#1604;&#1607;&#1575;&#1578;&#1601;</label><input type="tel" placeholder="Ex: 0555 12 34 56" id="ft"/></div>
+      <div class="fg"><label>Service souhaite / &#1575;&#1604;&#1582;&#1583;&#1605;&#1577;</label>
+        <select id="fsv">
+          <option value="">-- Choisir un service --</option>
+          <option>Consultation generale</option><option>Echographie</option>
+          <option>Analyses medicales</option><option>Perfusion / Injection</option>
+          <option>Suivi maladie chronique</option><option>Nebulisation</option>
+          <option>ECG</option><option>Visite a domicile</option>
+          <option>Urgence</option><option>Autre</option>
+        </select>
+      </div>
+      <div class="fr">
+        <div class="fg"><label>&#9898; Sexe</label><select id="fsex"><option value="">-- Choisir --</option><option>Femme</option><option>Homme</option></select></div>
+        <div class="fg"><label>&#127874; Date de naissance</label><input type="date" id="fdob"/></div>
+      </div>
+      <div class="fr">
+        <div class="fg"><label>Date preferee</label><input type="date" id="fd"/></div>
+        <div class="fg"><label>Heure preferee</label><select id="fh"><option>Matin (08h-12h)</option><option>Apres-midi (12h-18h)</option><option>Soir (18h-00h)</option></select></div>
+      </div>
+      <input type="hidden" id="fform-start" value=""/>
+      <div class="hp-wrap" aria-hidden="true">
+        <label for="fwebsite">Website</label>
+        <input type="text" id="fwebsite" name="website" tabindex="-1" autocomplete="off"/>
+      </div>
+      <div class="fg"><label>Message (optionnel)</label><textarea placeholder="Decrivez brievement votre motif de consultation..." id="fm"></textarea></div>
+      <div class="re-wrap" id="recaptcha-wrap" style="display:none">
+        <div class="g-recaptcha" id="recaptcha-box" data-sitekey=""></div>
+      </div>
+      <p class="re-note" id="recaptcha-note" style="display:none">Protection anti-spam activee. Veuillez valider le reCAPTCHA avant l'envoi.</p>
+      <button class="btn btn-t fsub" type="button" onclick="subForm()">&#10003; <span class="fr-t">Envoyer la demande</span><span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1573;&#1585;&#1587;&#1575;&#1604; &#1575;&#1604;&#1591;&#1604;&#1576;</span></button>
+      <p id="fstat" style="display:none;margin-top:.85rem;font-size:.82rem;font-weight:600;color:var(--teal-dp)" aria-live="polite"></p>
+      <div class="f-suc" id="fsuc">
+        <div class="ck"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-check"/></svg></div>
+        <h3 class="fr-t">Demande envoyee !</h3>
+        <h3 class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1578;&#1605; &#1573;&#1585;&#1587;&#1575;&#1604; &#1575;&#1604;&#1591;&#1604;&#1576;!</h3>
+        <p class="fr-t">Nous vous contacterons au <strong id="stel"></strong> pour confirmer votre rendez-vous.</p>
+        <p class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1587;&#1606;&#1578;&#1589;&#1604; &#1576;&#1603; &#1593;&#1604;&#1609; <strong id="stel2"></strong> &#1604;&#1578;&#1571;&#1603;&#1610;&#1583; &#1605;&#1608;&#1593;&#1583;&#1603;.</p>
+        <br/><a href="tel:0795999442" class="btn btn-t" style="margin-top:.5rem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Appeler maintenant</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq">
+  <div class="sh shc rv"><span class="ey">Questions Frequentes &mdash; &#1575;&#1587;&#1574;&#1604;&#1577; &#1588;&#1575;&#1574;&#1593;&#1577;</span><h2 class="st">Tout ce que vous <em>voulez savoir.</em></h2></div>
+  <div class="faq-l" style="margin-top:2.5rem">
+    <div class="fi rv">
+      <button class="fq" type="button" onclick="tFaq(this)" aria-expanded="false" aria-controls="faq-a-1">
+        <span class="fr-t">Faut-il un rendez-vous pour consulter ?</span>
+        <span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1607;&#1604; &#1610;&#1604;&#1586;&#1605; &#1605;&#1608;&#1593;&#1583; &#1604;&#1604;&#1575;&#1587;&#1578;&#1588;&#1575;&#1585;&#1577;&#1567;</span>
+        <span class="fch">&#9660;</span>
+      </button>
+      <div class="fa" id="faq-a-1" role="region" aria-hidden="true">
+        <div class="fai fr-t">Non, vous pouvez vous presenter directement sans rendez-vous. Les urgences sont toujours prises en charge immediatement. Pour les consultations planifiees, reservez via notre formulaire.</div>
+        <div class="fai ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1604;&#1575;&#1548; &#1610;&#1605;&#1603;&#1606;&#1603; &#1575;&#1604;&#1581;&#1590;&#1608;&#1585; &#1605;&#1576;&#1575;&#1588;&#1585;&#1577; &#1576;&#1583;&#1608;&#1606; &#1605;&#1608;&#1593;&#1583;. &#1575;&#1604;&#1581;&#1575;&#1604;&#1575;&#1578; &#1575;&#1604;&#1591;&#1575;&#1585;&#1574;&#1577; &#1578;&#1593;&#1575;&#1604;&#1580; &#1601;&#1608;&#1585;&#1575;&#1611;.</div>
+      </div>
+    </div>
+    <div class="fi rv d1">
+      <button class="fq" type="button" onclick="tFaq(this)" aria-expanded="false" aria-controls="faq-a-2">
+        <span class="fr-t">Quels sont les horaires exacts ?</span>
+        <span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1605;&#1575; &#1607;&#1610; &#1571;&#1608;&#1602;&#1575;&#1578; &#1575;&#1604;&#1593;&#1605;&#1604; &#1575;&#1604;&#1583;&#1602;&#1610;&#1602;&#1577;&#1567;</span>
+        <span class="fch">&#9660;</span>
+      </button>
+      <div class="fa" id="faq-a-2" role="region" aria-hidden="true">
+        <div class="fai fr-t">Retrouvez les horaires details juste en dessous dans la section dediee.</div>
+        <div class="fai ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1578;&#1580;&#1583; &#1571;&#1608;&#1602;&#1575;&#1578; &#1575;&#1604;&#1593;&#1605;&#1604; &#1575;&#1604;&#1605;&#1601;&#1589;&#1604;&#1577; &#1601;&#1610; &#1602;&#1587;&#1605; &#1575;&#1604;&#1587;&#1575;&#1593;&#1575;&#1578; &#1571;&#1583;&#1606;&#1575;&#1607;.</div>
+      </div>
+    </div>
+    <div class="fi rv d2">
+      <button class="fq" type="button" onclick="tFaq(this)" aria-expanded="false" aria-controls="faq-a-3">
+        <span class="fr-t">Les analyses sont-elles faites sur place ?</span>
+        <span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1607;&#1604; &#1575;&#1604;&#1578;&#1581;&#1575;&#1604;&#1610;&#1604; &#1578;&#1578;&#1605; &#1601;&#1610; &#1575;&#1604;&#1593;&#1610;&#1575;&#1583;&#1577;&#1567;</span>
+        <span class="fch">&#9660;</span>
+      </button>
+      <div class="fa" id="faq-a-3" role="region" aria-hidden="true">
+        <div class="fai fr-t">Oui, les analyses medicales courantes sont realisees directement dans notre laboratoire sur place : NFS, glycemie, bilan lipidique, serologie et autres. Resultats disponibles rapidement.</div>
+        <div class="fai ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1606;&#1593;&#1605;&#1548; &#1575;&#1604;&#1578;&#1581;&#1575;&#1604;&#1610;&#1604; &#1575;&#1604;&#1588;&#1575;&#1574;&#1593;&#1577; &#1578;&#1580;&#1585;&#1609; &#1605;&#1576;&#1575;&#1588;&#1585;&#1577; &#1601;&#1610; &#1605;&#1582;&#1576;&#1585;&#1606;&#1575;. &#1575;&#1604;&#1606;&#1578;&#1575;&#1574;&#1580; &#1605;&#1578;&#1575;&#1581;&#1577; &#1576;&#1587;&#1585;&#1593;&#1577;.</div>
+      </div>
+    </div>
+    <div class="fi rv d3">
+      <button class="fq" type="button" onclick="tFaq(this)" aria-expanded="false" aria-controls="faq-a-4">
+        <span class="fr-t">Faites-vous des visites a domicile ?</span>
+        <span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1607;&#1604; &#1578;&#1602;&#1608;&#1605;&#1608;&#1606; &#1576;&#1586;&#1610;&#1575;&#1585;&#1575;&#1578; &#1605;&#1606;&#1586;&#1604;&#1610;&#1577;&#1567;</span>
+        <span class="fch">&#9660;</span>
+      </button>
+      <div class="fa" id="faq-a-4" role="region" aria-hidden="true">
+        <div class="fai fr-t">Oui, des visites a domicile sont disponibles sur demande pour les patients a mobilite reduite, personnes agees ou en convalescence. Contactez-nous au <a href="tel:0795999442" style="color:var(--teal)">0795 99 94 42</a>.</div>
+        <div class="fai ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1606;&#1593;&#1605;&#1548; &#1575;&#1604;&#1586;&#1610;&#1575;&#1585;&#1575;&#1578; &#1575;&#1604;&#1605;&#1606;&#1586;&#1604;&#1610;&#1577; &#1605;&#1578;&#1575;&#1581;&#1577; &#1593;&#1604;&#1609; &#1575;&#1604;&#1591;&#1604;&#1576;. &#1575;&#1578;&#1589;&#1604; &#1593;&#1604;&#1609; <a href="tel:0795999442" style="color:var(--teal)">0795 99 94 42</a>.</div>
+      </div>
+    </div>
+    <div class="fi rv">
+      <button class="fq" type="button" onclick="tFaq(this)" aria-expanded="false" aria-controls="faq-a-5">
+        <span class="fr-t">Acceptez-vous la CNAS / CASNOS ?</span>
+        <span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1607;&#1604; &#1578;&#1602;&#1576;&#1604;&#1608;&#1606; &#1576;&#1591;&#1575;&#1602;&#1577; &#1575;&#1604;&#1588;&#1601;&#1575;&#1569;&#1567;</span>
+        <span class="fch">&#9660;</span>
+      </button>
+      <div class="fa" id="faq-a-5" role="region" aria-hidden="true">
+        <div class="fai fr-t">Contactez directement la clinique pour connaitre les modalites acceptees. Appelez le <a href="tel:0795999442" style="color:var(--teal)">0795 99 94 42</a> pour toute question relative aux assurances et remboursements.</div>
+        <div class="fai ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1575;&#1578;&#1589;&#1604; &#1605;&#1576;&#1575;&#1588;&#1585;&#1577; &#1604;&#1605;&#1593;&#1585;&#1601;&#1577; &#1591;&#1585;&#1602; &#1575;&#1604;&#1578;&#1587;&#1583;&#1610;&#1583; &#1575;&#1604;&#1605;&#1602;&#1576;&#1608;&#1604;&#1577;.</div>
+      </div>
+    </div>
+    <div class="fi rv d1">
+      <button class="fq" type="button" onclick="tFaq(this)" aria-expanded="false" aria-controls="faq-a-6">
+        <span class="fr-t">Comment se rendre a la clinique ?</span>
+        <span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1603;&#1610;&#1601; &#1571;&#1589;&#1604; &#1604;&#1604;&#1593;&#1610;&#1575;&#1583;&#1577;&#1567;</span>
+        <span class="fch">&#9660;</span>
+      </button>
+      <div class="fa" id="faq-a-6" role="region" aria-hidden="true">
+        <div class="fai fr-t">La clinique Health Clinic est situee a Mila, Algerie. <a href="https://www.google.com/maps/search/?api=1&query=Health+Clinic+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%B5%D8%AD%D8%A9+%D8%AF.%D8%B3%D9%8A%D8%A7%D8%B1%D9%8A+%D8%B1%D9%85%D8%B2%D9%8A,+Hay+Ben+Mouamer,+Mila,+Algeria" target="_blank" rel="noopener noreferrer" style="color:var(--teal)">Voir l'itineraire sur Google Maps &rarr;</a></div>
+        <div class="fai ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1593;&#1610;&#1575;&#1583;&#1577; &#1575;&#1604;&#1589;&#1581;&#1577; &#1578;&#1602;&#1593; &#1601;&#1610; &#1605;&#1610;&#1604;&#1575;&#1548; &#1575;&#1604;&#1580;&#1586;&#1575;&#1574;&#1585;. <a href="https://www.google.com/maps/search/?api=1&query=Health+Clinic+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%B5%D8%AD%D8%A9+%D8%AF.%D8%B3%D9%8A%D8%A7%D8%B1%D9%8A+%D8%B1%D9%85%D8%B2%D9%8A,+Hay+Ben+Mouamer,+Mila,+Algeria" target="_blank" rel="noopener noreferrer" style="color:var(--teal)">&#1575;&#1606;&#1602;&#1585; &#1607;&#1606;&#1575; &#1604;&#1585;&#1572;&#1610;&#1577; &#1575;&#1604;&#1605;&#1587;&#1575;&#1585;</a></div>
+      </div>
+    </div>
+    <div class="fi rv d2">
+      <button class="fq" type="button" onclick="tFaq(this)" aria-expanded="false" aria-controls="faq-a-7">
+        <span class="fr-t">L'echographie est-elle disponible pour les femmes enceintes ?</span>
+        <span class="ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif">&#1607;&#1604; &#1575;&#1604;&#1573;&#1610;&#1603;&#1608; &#1605;&#1578;&#1575;&#1581; &#1604;&#1604;&#1581;&#1608;&#1575;&#1605;&#1604;&#1567;</span>
+        <span class="fch">&#9660;</span>
+      </button>
+      <div class="fa" id="faq-a-7" role="region" aria-hidden="true">
+        <div class="fai fr-t">Oui, l'echographie obstetricale est disponible a la clinique. Consultez le Dr. Siari Ramzi pour tout suivi de grossesse. Appelez le <a href="tel:0795999442" style="color:var(--teal)">0795 99 94 42</a>.</div>
+        <div class="fai ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1606;&#1593;&#1605;&#1548; &#1573;&#1610;&#1603;&#1608; &#1575;&#1604;&#1581;&#1605;&#1604; &#1605;&#1578;&#1575;&#1581;. &#1575;&#1578;&#1589;&#1604; &#1593;&#1604;&#1609; <a href="tel:0795999442" style="color:var(--teal)">0795 99 94 42</a>.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HORAIRES -->
+<section class="sec sec-dk" id="horaires">
+  <div class="sh rv" style="margin-bottom:.75rem"><span class="ey ey-d">Horaires d'Ouverture &mdash; &#1571;&#1608;&#1602;&#1575;&#1578; &#1575;&#1604;&#1593;&#1605;&#1604;</span><h2 class="st st-l">Toujours <em>la pour vous.</em></h2><p class="ss ss-l fr-t">Consultez rapidement nos plages d'accueil selon le moment de la journee.</p><p class="ss ss-l ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1575;&#1591;&#1604;&#1593; &#1576;&#1587;&#1585;&#1593;&#1577; &#1593;&#1604;&#1609; &#1601;&#1578;&#1585;&#1575;&#1578; &#1575;&#1604;&#1575;&#1587;&#1578;&#1602;&#1576;&#1575;&#1604; &#1581;&#1587;&#1576; &#1608;&#1602;&#1578; &#1575;&#1604;&#1610;&#1608;&#1605;.</p></div>
+  <div class="h-vis">
+    <div class="h-big rv">
+      <p style="font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:rgba(255,255,255,.4);margin-bottom:.8rem">Heure actuelle &mdash; &#1575;&#1604;&#1608;&#1602;&#1578; &#1575;&#1604;&#1581;&#1575;&#1604;&#1610;</p>
+      <div class="h-clk"><span id="ch">00</span><span class="bsp">:</span><span id="cm">00</span></div>
+      <p id="cstat" style="margin-top:.7rem;font-weight:700" aria-live="polite"></p>
+      <div class="h-days" style="margin-top:2rem">
+        <div class="d-row"><span class="d-nm">Samedi &ndash; Jeudi</span><span class="d-h">08:00 &ndash; 00:00</span><span class="d-st">Ouvert</span></div>
+        <div class="d-row"><span class="d-nm">Vendredi</span><span class="d-h">08:00 &ndash; 00:00</span><span class="d-st">Ouvert</span></div>
+        <div class="d-row"><span class="d-nm" style="font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1603;&#1604; &#1571;&#1610;&#1575;&#1605; &#1575;&#1604;&#1571;&#1587;&#1576;&#1608;&#1593;</span><span class="d-h">08:00 &ndash; 00:00</span><span class="d-st">&#1605;&#1601;&#1578;&#1608;&#1581;</span></div>
+      </div>
+    </div>
+    <div class="h-cards">
+      <div class="h-card rv d1"><span class="h-ico"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-sun"/></svg></span><div><h4>Matinee</h4><p>08:00 &ndash; 12:00 &middot; Consultations generales, analyses, prises de sang a jeun.</p></div></div>
+      <div class="h-card rv d2"><span class="h-ico"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-sun"/></svg></span><div><h4>Apres-midi</h4><p>12:00 &ndash; 18:00 &middot; Echographies, ECG, perfusions, consultations et urgences.</p></div></div>
+      <div class="h-card rv d3"><span class="h-ico"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-moon"/></svg></span><div><h4>Soir &amp; Nuit</h4><p>18:00 &ndash; 00:00 &middot; Urgences et consultations pour ceux qui travaillent en journee.</p><button class="prl" onclick="window.print()"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-print"/></svg> Imprimer les horaires</button></div></div>
+      <div class="h-card rv d4" style="background:rgba(229,57,53,.12);border-color:rgba(229,57,53,.25)"><span class="h-ico"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-alert"/></svg></span><div><h4 style="color:#ff8a80">Urgences &mdash; &#1575;&#1587;&#1578;&#1593;&#1580;&#1575;&#1604;&#1575;&#1578;</h4><p>Prise en charge immediate sans rendez-vous, tous les jours jusqu'a minuit.</p></div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CONTACT & MAP -->
+<section class="sec sec-alt" id="contact">
+  <div class="sh rv"><span class="ey">Contact &amp; Localisation &mdash; &#1575;&#1578;&#1589;&#1604; &#1576;&#1606;&#1575;</span><h2 class="st">Venez nous <em>retrouver.</em></h2><p class="ss fr-t">Toutes les informations utiles pour nous joindre ou trouver la clinique en un coup d'oeil.</p><p class="ss ar-t" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl">&#1603;&#1604; &#1575;&#1604;&#1605;&#1593;&#1604;&#1608;&#1605;&#1575;&#1578; &#1575;&#1604;&#1605;&#1607;&#1605;&#1577; &#1604;&#1604;&#1575;&#1578;&#1589;&#1575;&#1604; &#1576;&#1606;&#1575; &#1571;&#1608; &#1575;&#1604;&#1608;&#1589;&#1608;&#1604; &#1573;&#1604;&#1609; &#1575;&#1604;&#1593;&#1610;&#1575;&#1583;&#1577; &#1576;&#1587;&#1585;&#1593;&#1577;.</p></div>
+  <div class="cl">
+    <div>
+      <div class="cc2">
+        <div class="ccd rv"><div class="c-ico"><svg class="icon icon-md" aria-hidden="true"><use href="#i-phone"/></svg></div><div class="c-b"><strong>Telephone principal</strong><a href="tel:0795999442">0795 99 94 42</a><div class="c-sub">&#1575;&#1604;&#1582;&#1591; &#1575;&#1604;&#1585;&#1574;&#1610;&#1587;&#1610;</div></div></div>
+        <div class="ccd rv d1"><div class="c-ico"><svg class="icon icon-md" aria-hidden="true"><use href="#i-phone"/></svg></div><div class="c-b"><strong>Ligne secondaire</strong><a href="tel:0673518084">0673 51 80 84</a><div class="c-sub">&#1575;&#1604;&#1582;&#1591; &#1575;&#1604;&#1579;&#1575;&#1606;&#1610;</div></div></div>
+        <div class="ccd rv d2"><div class="c-ico"><svg class="icon icon-md" aria-hidden="true"><use href="#i-phone"/></svg></div><div class="c-b"><strong>Ligne fixe</strong><a href="tel:0314293338">031 42 93 38</a><span class="c-sub">&#1575;&#1604;&#1607;&#1575;&#1578;&#1601; &#1575;&#1604;&#1579;&#1575;&#1576;&#1578;</span></div></div>
+        <div class="ccd rv d3"><div class="c-ico"><svg class="icon icon-md" aria-hidden="true"><use href="#i-map-pin"/></svg></div><div class="c-b"><strong>Adresse</strong><a href="https://www.google.com/maps/search/?api=1&query=Health+Clinic+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%B5%D8%AD%D8%A9+%D8%AF.%D8%B3%D9%8A%D8%A7%D8%B1%D9%8A+%D8%B1%D9%85%D8%B2%D9%8A,+Hay+Ben+Mouamer,+Mila,+Algeria" target="_blank" rel="noopener noreferrer">Hay Ben Mouamer, pres du Registre Commercial, Mila</a><div class="c-sub">&#1605;&#1610;&#1604;&#1575;&#1548; &#1575;&#1604;&#1580;&#1586;&#1575;&#1574;&#1585;</div></div></div>
+        <div class="ccd rv d3"><div class="c-ico"><svg class="icon icon-md" aria-hidden="true"><use href="#i-clock"/></svg></div><div class="c-b"><strong>Horaires</strong><span>08:00 &ndash; 00:00 &middot; 7j/7</span><div class="c-sub">&#1603;&#1604; &#1571;&#1610;&#1575;&#1605; &#1575;&#1604;&#1571;&#1587;&#1576;&#1608;&#1593;</div></div></div>
+      </div>
+      <div class="s-row rv" style="margin-top:1.2rem">
+        <a href="https://www.facebook.com/share/18hEHCYJL5/" target="_blank" rel="noopener noreferrer" class="s-btn s-fb"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg> Facebook</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Health+Clinic+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%B5%D8%AD%D8%A9+%D8%AF.%D8%B3%D9%8A%D8%A7%D8%B1%D9%8A+%D8%B1%D9%85%D8%B2%D9%8A,+Hay+Ben+Mouamer,+Mila,+Algeria" target="_blank" rel="noopener noreferrer" class="s-btn s-gm"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-map-pin"/></svg> Google Maps</a>
+        <a href="https://wa.me/213795999442" target="_blank" rel="noopener noreferrer" class="s-btn s-wa"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-message"/></svg> WhatsApp</a>
+      </div>
+    </div>
+    <div class="mw rv d2">
+      <iframe src="https://www.google.com/maps?q=Health+Clinic+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%B5%D8%AD%D8%A9+%D8%AF.%D8%B3%D9%8A%D8%A7%D8%B1%D9%8A+%D8%B1%D9%85%D8%B2%D9%8A,+Hay+Ben+Mouamer,+Mila,+Algeria&ll=36.4475039,6.2575839&z=19&hl=fr&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Health Clinic - Dr. Siari Ramzi, Mila"></iframe>
+      <div class="s-row" style="margin-top:1rem;justify-content:center">
+        <a href="https://www.google.com/maps/search/?api=1&query=Health+Clinic+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%B5%D8%AD%D8%A9+%D8%AF.%D8%B3%D9%8A%D8%A7%D8%B1%D9%8A+%D8%B1%D9%85%D8%B2%D9%8A,+Hay+Ben+Mouamer,+Mila,+Algeria" target="_blank" rel="noopener noreferrer" class="s-btn s-gm"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-map-pin"/></svg> Ouvrir la fiche clinique</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-main">
+    <div class="f-br">
+      <a class="logo" href="#" style="text-decoration:none;display:inline-flex;align-items:center;gap:.8rem">
+        <div class="lm" style="width:40px;height:40px;overflow:hidden;padding:0">
+          <img src="./assets/images/logo-primary.png" alt="Health Clinic Logo"/>
+        </div>
+        <div class="lt"><strong style="color:#fff">Health Clinic</strong><em>&#1593;&#1610;&#1575;&#1583;&#1577; &#1575;&#1604;&#1589;&#1581;&#1577;</em></div>
+      </a>
+      <p>Dr. Siari Ramzi &middot; Hay Ben Mouamer, Mila, Algerie<br/>Medecine generale, suivi et soins de proximite.</p>
+      <div class="s-row">
+        <a href="https://www.facebook.com/share/18hEHCYJL5/" target="_blank" rel="noopener noreferrer" class="s-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Health+Clinic+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%B5%D8%AD%D8%A9+%D8%AF.%D8%B3%D9%8A%D8%A7%D8%B1%D9%8A+%D8%B1%D9%85%D8%B2%D9%8A,+Hay+Ben+Mouamer,+Mila,+Algeria" target="_blank" rel="noopener noreferrer" class="s-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></a>
+        <a href="https://wa.me/213795999442" target="_blank" rel="noopener noreferrer" class="s-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+        <a href="tel:0795999442" class="s-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+      </div>
+    </div>
+    <div class="f-col">
+      <h4>Services</h4>
+      <a href="#services">Consultation Generale</a>
+      <a href="#services">Echographie</a>
+      <a href="#services">Analyses Medicales</a>
+      <a href="#services">Perfusion &amp; Injection</a>
+      <a href="#services">Maladies Chroniques</a>
+      <a href="#services">Visites a Domicile</a>
+    </div>
+    <div class="f-col">
+      <h4>Navigation</h4>
+      <a href="#home">Accueil</a>
+      <a href="#about">A Propos</a>
+      <a href="#testimonials">Avis Patients</a>
+      <a href="#appointment">Rendez-vous</a>
+      <a href="#faq">FAQ</a>
+      <a href="#horaires">Horaires</a>
+    </div>
+    <div class="f-col">
+      <h4>Contact</h4>
+      <a href="tel:0795999442"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0795 99 94 42</a>
+      <a href="tel:0673518084"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0673 51 80 84</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Health+Clinic+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%B5%D8%AD%D8%A9+%D8%AF.%D8%B3%D9%8A%D8%A7%D8%B1%D9%8A+%D8%B1%D9%85%D8%B2%D9%8A,+Hay+Ben+Mouamer,+Mila,+Algeria" target="_blank" rel="noopener noreferrer"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Hay Ben Mouamer, pres du Registre Commercial, Mila</a>
+      <a href="https://wa.me/213795999442" target="_blank" rel="noopener noreferrer"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-message"/></svg> WhatsApp</a>
+      <span style="margin-top:.4rem;display:block"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 08:00 &ndash; 00:00 &middot; 7/7</span>
+    </div>
+  </div>
+  <div class="f-bot">
+    <span>&copy; 2024 <strong style="color:#fff">Health Clinic</strong> &mdash; &#1593;&#1610;&#1575;&#1583;&#1577; &#1575;&#1604;&#1589;&#1581;&#1577; &middot; Dr. Siari Ramzi &middot; Mila, Algerie</span>
+    <span>08:00 &ndash; 00:00 &middot; 7j/7 &middot; <a href="tel:0795999442">0795 99 94 42</a></span>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="flbs">
+  <div class="fw"><span class="f-lbl">Haut de page</span><button class="fab fab-tp" id="ftp" type="button" aria-label="Haut de page" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg></button></div>
+  <div class="fw"><span class="f-lbl">WhatsApp</span><a href="https://wa.me/213795999442" target="_blank" rel="noopener noreferrer" class="fab fab-wa"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a></div>
+  <div class="fw"><span class="f-lbl">Appeler &mdash; &#1575;&#1578;&#1589;&#1604;</span><a href="tel:0795999442" class="fab fab-cl"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.7 12a19.79 19.79 0 0 1-3-8.57A2 2 0 0 1 3.72 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
+</div>
+
+<!-- COOKIE -->
+<div id="ck">
+  <p><svg class="icon icon-sm" aria-hidden="true"><use href="#i-cookie"/></svg> Ce site utilise des cookies pour ameliorer votre experience. <a href="#">En savoir plus.</a></p>
+  <div class="ck-act">
+    <button class="ck-ok" onclick="dCk()">Accepter</button>
+    <button class="ck-no" onclick="dCk()">Refuser</button>
+  </div>
+</div>
+
+
+<script src="./assets/js/main.js" defer></script>
+</body>
+</html>
+
